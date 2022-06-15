@@ -18,6 +18,7 @@ The game also supports some commands
 - Dir (overview of the files you have on your system)
 - Del (delete a file)
 - Forfeit (forfeit a session. Will count as failure)
+- Help (show this wiki)
 - Exit (exits the game)
 
 ## Dir command
